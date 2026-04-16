@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: core-api-24983
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/core-api-24983
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
